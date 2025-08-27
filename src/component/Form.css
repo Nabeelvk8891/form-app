@@ -1,0 +1,37 @@
+html body{
+  background-color: azure;
+}
+
+.form-container{
+    color: black;
+    padding: 20px;
+    background-color: rgb(214, 227, 255);
+    border-radius: 20px;
+}
+.input-container{
+    padding: 5px;
+    margin: 5px 0;
+    display: flex;
+    justify-content: space-between;
+
+}
+.Form label{
+    margin-right: 30px;
+}
+.Form input{
+    border-radius: 6px;
+    color: black;
+    background-color: rgb(255, 255, 255);
+    border: none;
+}
+
+.Form button{
+    background-color: rgb(0, 153, 255);
+    border-radius: 50px;
+}
+.Form button:hover{
+    background-color: rgb(0, 110, 184);
+
+
+}
+
